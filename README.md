@@ -40,6 +40,6 @@ The whole dataset should be placed within this repository as `data` such that da
 If you publish any work based on the contents of this repository please cite ([CITATION file](CITATION)):
 
 Chon Lok Lei, Alexander P. Clark, Michael Clerx, Siyu Wei, Meye Bloothooft, Teun P. de Boer, David J. Christini, Trine Krogh-Madsen, Gary R. Mirams.
-(2024).
-[Resolving artefacts in voltage-clamp experiments with computational modelling: an application to fast sodium current recordings](https://doi.org/10.1101/2024.07.23.604780).
-bioRxiv, 2024.07.23.604780.
+(2025).
+[Resolving artefacts in voltage-clamp experiments with computational modeling: an application to fast sodium current recordings](https://doi.org/10.1002/advs.202500691).
+Advanced Science. 12, no. 30: e00691.
