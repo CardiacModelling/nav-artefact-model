@@ -1,19 +1,22 @@
 To cite this repository or the article in publications, please use:
 
 Chon Lok Lei, Alexander P. Clark, Michael Clerx, Siyu Wei, Meye Bloothooft, Teun P. de Boer, David J. Christini, Trine Krogh-Madsen, Gary R. Mirams.
-(2024).
-Resolving artefacts in voltage-clamp experiments with computational modelling: an application to fast sodium current recordings.
-bioRxiv, 2024.07.23.604780.
+(2025).
+Resolving artefacts in voltage-clamp experiments with computational modeling: an application to fast sodium current recordings.
+Advanced Science. 12, no. 30: e00691.
 
-https://doi.org/10.1101/2024.07.23.604780
+https://doi.org/10.1002/advs.202500691
 
 A BibTeX entry for LaTeX users is
-@article {Lei2024bioRxiv,
+@article {Lei2025AdvSci,
 	author = {Lei, Chon Lok and Clark, Alexander P. and Clerx, Michael and Wei, Siyu and Bloothooft, Meye and de Boer, Teun P. and Christini, David J. and Krogh-Madsen, Trine and Mirams, Gary R.},
-	title = {Resolving artefacts in voltage-clamp experiments with computational modelling: an application to fast sodium current recordings},
-	year = {2024},
-	doi = {10.1101/2024.07.23.604780},
-	URL = {https://www.biorxiv.org/content/early/2024/07/24/2024.07.23.604780},
-	eprint = {https://www.biorxiv.org/content/early/2024/07/24/2024.07.23.604780.full.pdf},
-	journal = {bioRxiv}
+	title = {Resolving artefacts in voltage-clamp experiments with computational modeling: an application to fast sodium current recordings},
+	year = {2025},
+	doi = {https://doi.org/10.1002/advs.202500691},
+	URL = {https://advanced.onlinelibrary.wiley.com/doi/abs/10.1002/advs.202500691},
+	eprint = {https://advanced.onlinelibrary.wiley.com/doi/pdf/10.1002/advs.202500691},
+	journal = {Advanced Science},
+	volume = {12},
+	number = {30},
+	pages = {e00691}
 }
